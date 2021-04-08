@@ -17,3 +17,5 @@
 #### Per package versioning
 Requires conventional commits to determine how each package has changed.
 
+## Performance
+https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
