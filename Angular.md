@@ -63,7 +63,13 @@ import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms'
 // Injection
 constructor(private fb: FormBuilder, ...) { ... }
 
+onInit() {
+  // Ensure form is clean
+  this.<formName>.reset();
 
+  // Pre-fill form where <formFieldName> is of type FormControl
+  this.<formFieldName>.setValue('Some desired string')
+}
 ```
 
 #### Validation
