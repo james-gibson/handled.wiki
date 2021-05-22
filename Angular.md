@@ -82,6 +82,11 @@ onInit() {
 ```
 // Class properties (assuming class has a formBuilder)
 description = new FormControl('');
+<formName> = this.fb.group({ // Note: this method might be deprecated...check this
+   ...
+   description: this.description,
+   ...
+ })
 
 // Hydrating inside the class
 this.description.setValue('A really interesting description');
