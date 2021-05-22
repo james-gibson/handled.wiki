@@ -44,6 +44,11 @@ Available Schematics:
 - drag-drop     |  Component that uses the @angular/cdk/drag-drop directives for creating an interactive to-do list
 
 ### Forms
+
+#### Links
+https://blog.logrocket.com/angular-formbuilder-reactive-form-validation/
+
+#### General Gist
 ```
 // imports
 import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
@@ -96,10 +101,17 @@ console.log({description: this.description.value});
 #### Validation
 
 
-Show relevant error message
+Show relevant error message at the form level
 ```
 <mat-error *ngIf="!<formName>.valid">
   Whoops, you missed something.
+</mat-error>
+```
+
+Show relevant error message at the field level (required)
+```
+<mat-error *ngIf="<formName>.controls['<fieldName>'].hasError('required')">
+ <fieldName> is <strong>strongly</strong> suggested
 </mat-error>
 ```
 
