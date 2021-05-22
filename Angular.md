@@ -72,6 +72,19 @@ onInit() {
 }
 ```
 
+#### Examples
+##### Add text area input
+```
+// Class properties (assuming class has a formBuilder)
+description = new FormControl('');
+
+// Hydrating
+this.description.setValue('A really interesting description');
+
+// Reading
+console.log({description: this.description.value});
+```
+
 #### Validation
 
 
