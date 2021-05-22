@@ -78,11 +78,19 @@ onInit() {
 // Class properties (assuming class has a formBuilder)
 description = new FormControl('');
 
-// Hydrating
+// Hydrating inside the class
 this.description.setValue('A really interesting description');
 
-// Reading
+// Reading from inside the class
 console.log({description: this.description.value});
+
+// Add to template
+ <mat-form-field>
+   <textarea matInput
+    placeholder="Description"
+    [formControl]="description">
+   </textarea>
+ </mat-form-field>
 ```
 
 #### Validation
