@@ -1,4 +1,12 @@
 # GraphQL
+## Things to learn
+- <todo>
+
+## Things to prototype
+- Finish federation prototype
+- Schematics
+- 
+
 
 ## Relevant Libraries
 ### Apollo
