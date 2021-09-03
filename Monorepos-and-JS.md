@@ -23,3 +23,13 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 
 ## Talks
 - https://www.youtube.com/watch?v=rdeBtjBNcDI (marcel from resideo)
+
+## Tools
+- https://github.com/todogroup/repolinter
+- https://blog.gruntwork.io/introducing-git-xargs-an-open-source-tool-to-update-multiple-github-repos-753f9f3675ec
+- https://github.com/getyourguide/auto-pr/
+- https://github.com/Clever/microplane
+- https://github.com/Skyscanner/turbolift
+- https://github.com/octoherd/cli
+- https://github.com/NerdWalletOSS/shepherd
+- https://github.com/FormidableLabs/multibot
