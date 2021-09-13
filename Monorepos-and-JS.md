@@ -26,6 +26,7 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 
 ## Visualizations
 - (react) https://semiotic.nteract.io/
+- https://github.com/sverweij/dependency-cruiser
 
 ## Underlying Tools
 - https://github.com/npm/arborist (add visualization on top?)
@@ -39,3 +40,4 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 - https://github.com/octoherd/cli
 - https://github.com/NerdWalletOSS/shepherd
 - https://github.com/FormidableLabs/multibot
+- https://frontside.com/effection/docs/guides/introduction
