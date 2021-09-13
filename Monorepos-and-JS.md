@@ -24,6 +24,11 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 ## Talks
 - https://www.youtube.com/watch?v=rdeBtjBNcDI (marcel from resideo)
 
+## Visualizations
+
+## Underlying Tools
+- https://github.com/npm/arborist (add visualization on top?)
+
 ## Tools
 - https://github.com/todogroup/repolinter
 - https://blog.gruntwork.io/introducing-git-xargs-an-open-source-tool-to-update-multiple-github-repos-753f9f3675ec
