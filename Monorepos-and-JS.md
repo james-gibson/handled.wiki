@@ -25,6 +25,7 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 - https://www.youtube.com/watch?v=rdeBtjBNcDI (marcel from resideo)
 
 ## Visualizations
+- (react) https://semiotic.nteract.io/
 
 ## Underlying Tools
 - https://github.com/npm/arborist (add visualization on top?)
