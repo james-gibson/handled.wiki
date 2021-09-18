@@ -27,6 +27,7 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 ## Visualizations
 - (react) https://semiotic.nteract.io/
 - https://github.com/sverweij/dependency-cruiser
+- Browse package contents https://www.runpkg.com/?semver@7.3.5/package.json
 
 ## Underlying Tools
 - https://github.com/npm/arborist (add visualization on top?)
