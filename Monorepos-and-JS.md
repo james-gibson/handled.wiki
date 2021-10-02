@@ -43,3 +43,7 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 - https://github.com/FormidableLabs/multibot
 - https://frontside.com/effection/docs/guides/introduction
 - https://github.com/Akryum/peeky
+
+
+## Research Tools
+- https://kandi.openweaver.com/home 
