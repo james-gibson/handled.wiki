@@ -58,4 +58,4 @@ https://blog.logrocket.com/the-what-when-why-and-how-of-federated-graphql/
 https://github.com/apollographql/federation-demo#apollo-federation-demo
 https://principledgraphql.com/
 https://medium.com/pipedrive-engineering/journey-to-federated-graphql-2a6f2eecc6a4
-
+https://www.apollographql.com/docs/federation/managed-federation/deployment/
