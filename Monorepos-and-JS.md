@@ -24,6 +24,9 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 ## Talks
 - https://www.youtube.com/watch?v=rdeBtjBNcDI (marcel from resideo)
 
+## Critical Analysis 
+- https://overreacted.io/npm-audit-broken-by-design/
+
 ## Visualizations
 - (react) https://semiotic.nteract.io/
 - https://github.com/sverweij/dependency-cruiser
