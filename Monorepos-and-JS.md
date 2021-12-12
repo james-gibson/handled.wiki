@@ -35,6 +35,7 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 
 ## Underlying Tools
 - https://github.com/npm/arborist (add visualization on top?)
+- https://dzone.com/articles/how-to-use-npm-rest-api-to-get-audit-npm-audit-res
 
 ## Tools
 - https://github.com/todogroup/repolinter
