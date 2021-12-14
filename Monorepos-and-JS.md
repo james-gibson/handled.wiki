@@ -49,6 +49,8 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 - https://frontside.com/effection/docs/guides/introduction
 - https://github.com/Akryum/peeky
 - https://github.com/weiran-zsd/dts-cli
+- https://github.com/depcheck/depcheck
+- https://bors.tech/documentation/
 
 ## Research Tools
 - https://kandi.openweaver.com/home 
