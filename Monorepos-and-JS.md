@@ -54,3 +54,6 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 
 ## Research Tools
 - https://kandi.openweaver.com/home 
+
+## Misc
+- https://2ality.com/2022/01/esm-specifiers.html?s=09
