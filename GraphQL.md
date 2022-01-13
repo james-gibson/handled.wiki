@@ -59,3 +59,4 @@ https://github.com/apollographql/federation-demo#apollo-federation-demo
 https://principledgraphql.com/
 https://medium.com/pipedrive-engineering/journey-to-federated-graphql-2a6f2eecc6a4
 https://www.apollographql.com/docs/federation/managed-federation/deployment/
+https://www.fastly.com/blog/exploring-the-security-implications-of-graphql
