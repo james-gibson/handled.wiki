@@ -57,3 +57,4 @@ https://gregoryszorc.com/blog/2021/04/06/surprisingly-slow/
 
 ## Misc
 - https://2ality.com/2022/01/esm-specifiers.html?s=09
+- https://github.blog/2022-01-13-how-five-open-source-communities-are-using-github-discussions/
